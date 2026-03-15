@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Картинка с описанием</title>
+    <style>
+        /* Минимум стилей */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f0f2f5;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 700px;
+            background: white;
+            border-radius: 24px;
+            padding: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 20px;
+            display: block;
+            margin-bottom: 25px;
+        }
+        .text-block {
+            text-align: left;
+        }
+        h2 {
+            margin: 0 0 10px 0;
+            color: #1a1a1a;
+            font-size: 1.8rem;
+        }
+        p {
+            margin: 0;
+            line-height: 1.6;
+            color: #2c3e50;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="text-block">
+            <h2>Отчет по лабораторной 1</h2>
+            <p>Выполнил Козловский Артём</p>
+        </div>
+        <!-- Картинка-->
+        <img src="1.png" 
+             alt="авторизация">
+        
+        <!-- описание-->
+        <div class="text-block">
+            <h2>подключение через ssh</h2>
+            <p>Солнце медленно опускается за горные вершины, окрашивая небо в тёплые оранжевые тона. Национальный парк Гранд-Титон, Вайоминг.</p>
+        </div>
+    </div>
+</body>
+</html>
